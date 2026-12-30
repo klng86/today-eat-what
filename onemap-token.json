@@ -1,6 +1,6 @@
 {
   "access_token": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoyMjA3MiwiZm9yZXZlciI6ZmFsc2UsImlzcyI6Ik9uZU1hcCIsImlhdCI6MTc5ODUzOTI2MSwibmJmIjoxNzk4NTM5MjYxLCJleHAiOjE3OTg3OTg0NjEsImp0aSI6ImJmYWMyZDNkLWM3MzUtNGMyYi1iN2FmLTgwOTkxNDMxNmM1NyJ9.NOnefIVTTnHj0wvM63K5V9EWe5FrFHQXh4-3doPG3OCRFZtccTm5lywFQ96W0lYmgR3HNR0gT16SChw93nXDoCIRZEEiM8QIb5pS-yzDqp2McMRXxLV12bPZzXICVS8Rx1TTnlei-suoEJ06tLgPvdC4-V7HLeHSElmIxhDr5C9Jwx947OiLjH3tTIIFTSsrlAyUQr8Bba8mSniVj0XHTt0nmDNmtqzdpkiPk7eSorEtH49l60_hVCGhCJDhZYpzH8LV9yaNm1xVysPEYRK9q2HP0f3HY9pXQWk-TgOuyTadqiQ8P81bMixIcnqB4jNNsJsKCI0kl5HWIOxXuZnaiQ",
   "expiry_timestamp": "1798798461",
-  "refreshed_at": "2026-12-29T10:14:21Z",
+  "refreshed_at": "2026-12-30T10:05:52Z",
   "note": "Auto-refreshed by .github/workflows/refresh-onemap-token.yml — do not edit by hand, it will be overwritten."
 }
